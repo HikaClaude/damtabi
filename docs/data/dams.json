@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T23:06:03+09:00",
-  "base_obs_time": "2026/12/10 23:00",
+  "generated_at": "2026-12-18T10:24:14+09:00",
+  "base_obs_time": "2026/12/18 10:20",
   "source": {
     "name": "国土交通省 川の防災情報",
     "url": "https://www.river.go.jp/kawabou/pcfull/tm",
@@ -133,10 +133,10 @@
   "summary": {
     "total": 80,
     "by_status": {
-      "ok": 25,
-      "closed": 2,
+      "ok": 22,
       "missing": 2,
       "not_provided": 39,
+      "closed": 5,
       "no_source": 6,
       "partial": 6
     }
@@ -182,7 +182,7 @@
         "end_md": "09-30"
       },
       "in_flood_season": false,
-      "obs_time": "2026/12/10 23:00",
+      "obs_time": "2026/12/18 10:20",
       "rate_irrigation": {
         "value": 100,
         "status": "ok",
@@ -190,27 +190,27 @@
       },
       "rate_irrigation_calculated": null,
       "rate_effective": {
-        "value": 37.8,
+        "value": 33.5,
         "status": "ok",
         "reason": null
       },
       "storage_level_m": {
-        "value": 246.37,
+        "value": 245.27,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 5920,
+        "value": 5213,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 134.94,
+        "value": 64.88,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 125.53,
+        "value": 71.14,
         "status": "ok",
         "reason": null
       },
@@ -259,39 +259,39 @@
         "end_md": "09-30"
       },
       "in_flood_season": false,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
-        "value": null,
-        "status": "closed",
-        "reason": "閉局"
+        "value": 60.8,
+        "status": "ok",
+        "reason": null
       },
       "rate_irrigation_calculated": null,
       "rate_effective": {
-        "value": null,
-        "status": "closed",
-        "reason": "閉局"
+        "value": 60.8,
+        "status": "ok",
+        "reason": null
       },
       "storage_level_m": {
-        "value": null,
-        "status": "closed",
-        "reason": "閉局"
+        "value": 250.34,
+        "status": "ok",
+        "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": null,
-        "status": "closed",
-        "reason": "閉局"
+        "value": 7363,
+        "status": "ok",
+        "reason": null
       },
       "inflow_m3s": {
-        "value": null,
-        "status": "closed",
-        "reason": "閉局"
+        "value": 9.28,
+        "status": "ok",
+        "reason": null
       },
       "outflow_m3s": {
-        "value": null,
-        "status": "closed",
-        "reason": "閉局"
+        "value": 16.37,
+        "status": "ok",
+        "reason": null
       },
-      "data_status": "closed",
+      "data_status": "ok",
       "illustration": null,
       "inclusion": "core",
       "inclusion_reason": null
@@ -332,7 +332,7 @@
       "manager_office": "富山土木センター",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "missing",
@@ -345,7 +345,7 @@
         "reason": "欠測（観測所からデータが届いていない）"
       },
       "storage_level_m": {
-        "value": 315.55,
+        "value": 310.35,
         "status": "ok",
         "reason": null
       },
@@ -355,12 +355,12 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "inflow_m3s": {
-        "value": 8.06,
+        "value": 3.2,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 6.85,
+        "value": 6.52,
         "status": "ok",
         "reason": null
       },
@@ -409,7 +409,7 @@
         "end_md": "09-30"
       },
       "in_flood_season": false,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": 100,
         "status": "ok",
@@ -417,27 +417,27 @@
       },
       "rate_irrigation_calculated": null,
       "rate_effective": {
-        "value": 70.8,
+        "value": 68.5,
         "status": "ok",
         "reason": null
       },
       "storage_level_m": {
-        "value": 338.21,
+        "value": 337.8,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 4582,
+        "value": 4433,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 11.34,
+        "value": 7.71,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 11.32,
+        "value": 7.71,
         "status": "ok",
         "reason": null
       },
@@ -486,35 +486,35 @@
         "end_md": "09-30"
       },
       "in_flood_season": false,
-      "obs_time": "2026/12/10 23:00",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
-        "value": 43.9,
+        "value": 38.8,
         "status": "ok",
         "reason": null
       },
       "rate_irrigation_calculated": null,
       "rate_effective": {
-        "value": 37.8,
+        "value": 33.4,
         "status": "ok",
         "reason": null
       },
       "storage_level_m": {
-        "value": 40.79,
+        "value": 40.51,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 700,
+        "value": 619,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 42.63,
+        "value": 40.11,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 41.47,
+        "value": 41.18,
         "status": "ok",
         "reason": null
       },
@@ -563,35 +563,35 @@
         "end_md": "09-30"
       },
       "in_flood_season": false,
-      "obs_time": "2026/12/10 23:00",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
-        "value": 55.7,
+        "value": 41.3,
         "status": "ok",
         "reason": null
       },
       "rate_irrigation_calculated": null,
       "rate_effective": {
-        "value": 57.6,
+        "value": 42.6,
         "status": "ok",
         "reason": null
       },
       "storage_level_m": {
-        "value": 891.79,
+        "value": 890.8,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 529,
+        "value": 392,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 9.7,
+        "value": 4.7,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 9.7,
+        "value": 6.2,
         "status": "ok",
         "reason": null
       },
@@ -636,35 +636,35 @@
       "manager_office": "境川ダム管理事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 23:00",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
-        "value": 99.9,
+        "value": 99.3,
         "status": "ok",
         "reason": null
       },
       "rate_irrigation_calculated": null,
       "rate_effective": {
-        "value": 90,
+        "value": 89.5,
         "status": "ok",
         "reason": null
       },
       "storage_level_m": {
-        "value": 570.23,
+        "value": 570.04,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 48646,
+        "value": 48361,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 15.61,
+        "value": 12.67,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 11.44,
+        "value": 12.66,
         "status": "ok",
         "reason": null
       },
@@ -709,7 +709,7 @@
       "manager_office": "砺波土木センター",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 23:00",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -722,22 +722,22 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 340.58,
+        "value": 340.04,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 11083,
+        "value": 10689,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 12.46,
+        "value": 9.33,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 20.37,
+        "value": 0,
         "status": "ok",
         "reason": null
       },
@@ -782,7 +782,7 @@
       "manager_office": "農林水産省北陸地整管内",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:00",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -795,7 +795,7 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 180.98,
+        "value": 182.54,
         "status": "ok",
         "reason": null
       },
@@ -810,7 +810,7 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "outflow_m3s": {
-        "value": 0.54,
+        "value": 0.57,
         "status": "ok",
         "reason": null
       },
@@ -855,35 +855,35 @@
       "manager_office": "子撫川統合ダム管理事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 23:00",
+      "obs_time": "2026/12/18 10:20",
       "rate_irrigation": {
-        "value": 100,
+        "value": 98.7,
         "status": "ok",
         "reason": null
       },
       "rate_irrigation_calculated": null,
       "rate_effective": {
-        "value": 48.2,
+        "value": 47.1,
         "status": "ok",
         "reason": null
       },
       "storage_level_m": {
-        "value": 99.69,
+        "value": 99.5,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 3368,
+        "value": 3306,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 3.83,
+        "value": 2.58,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 3.85,
+        "value": 1.65,
         "status": "ok",
         "reason": null
       },
@@ -932,35 +932,35 @@
         "end_md": "09-30"
       },
       "in_flood_season": false,
-      "obs_time": "2026/12/10 23:00",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
-        "value": 69.9,
+        "value": 100,
         "status": "ok",
         "reason": null
       },
       "rate_irrigation_calculated": null,
       "rate_effective": {
-        "value": 45.4,
+        "value": 68,
         "status": "ok",
         "reason": null
       },
       "storage_level_m": {
-        "value": 259.39,
+        "value": 263.43,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 1633,
+        "value": 2149,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 2.47,
+        "value": 1.66,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 1.88,
+        "value": 1.61,
         "status": "ok",
         "reason": null
       },
@@ -1005,7 +1005,7 @@
       "manager_office": "砺波土木センター",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 23:00",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -1018,24 +1018,24 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 335.63,
-        "status": "ok",
-        "reason": null
+        "value": null,
+        "status": "missing",
+        "reason": "欠測（観測所からデータが届いていない）"
       },
       "storage_capacity_1000m3": {
-        "value": 4838,
-        "status": "ok",
-        "reason": null
+        "value": null,
+        "status": "missing",
+        "reason": "欠測（観測所からデータが届いていない）"
       },
       "inflow_m3s": {
-        "value": 4.11,
-        "status": "ok",
-        "reason": null
+        "value": null,
+        "status": "missing",
+        "reason": "欠測（観測所からデータが届いていない）"
       },
       "outflow_m3s": {
-        "value": 4.11,
-        "status": "ok",
-        "reason": null
+        "value": null,
+        "status": "missing",
+        "reason": "欠測（観測所からデータが届いていない）"
       },
       "data_status": "not_provided",
       "illustration": null,
@@ -1078,7 +1078,7 @@
       "manager_office": "入善土木事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "missing",
@@ -1091,7 +1091,7 @@
         "reason": "欠測（観測所からデータが届いていない）"
       },
       "storage_level_m": {
-        "value": 229.23,
+        "value": 229.01,
         "status": "ok",
         "reason": null
       },
@@ -1101,12 +1101,12 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "inflow_m3s": {
-        "value": 18.91,
+        "value": 16.71,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 18.89,
+        "value": 17.64,
         "status": "ok",
         "reason": null
       },
@@ -1151,7 +1151,7 @@
       "manager_office": "新川土木センター",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 23:00",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "closed",
@@ -1228,35 +1228,35 @@
         "end_md": "09-30"
       },
       "in_flood_season": false,
-      "obs_time": "2026/12/10 23:00",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
-        "value": 34.3,
+        "value": 7.1,
         "status": "ok",
         "reason": null
       },
       "rate_irrigation_calculated": null,
       "rate_effective": {
-        "value": 34.3,
+        "value": 7.1,
         "status": "ok",
         "reason": null
       },
       "storage_level_m": {
-        "value": 187.71,
+        "value": 180.65,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 1179,
+        "value": 244,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 9.24,
+        "value": 6.47,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 13.15,
+        "value": 6.71,
         "status": "ok",
         "reason": null
       },
@@ -1305,35 +1305,35 @@
         "end_md": "09-30"
       },
       "in_flood_season": false,
-      "obs_time": "2026/12/10 23:00",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
-        "value": 100,
+        "value": 92.9,
         "status": "ok",
         "reason": null
       },
       "rate_irrigation_calculated": null,
       "rate_effective": {
-        "value": 83,
+        "value": 74.8,
         "status": "ok",
         "reason": null
       },
       "storage_level_m": {
-        "value": 283.67,
+        "value": 282.77,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 3211,
+        "value": 2890,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 11.15,
+        "value": 4.97,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 10.2,
+        "value": 5.84,
         "status": "ok",
         "reason": null
       },
@@ -1378,35 +1378,35 @@
       "manager_office": "白岩川ダム管理事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 23:00",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
-        "value": 1.2,
+        "value": 0.7,
         "status": "ok",
         "reason": null
       },
       "rate_irrigation_calculated": null,
       "rate_effective": {
-        "value": 0.3,
+        "value": 0.2,
         "status": "ok",
         "reason": null
       },
       "storage_level_m": {
-        "value": 124.3,
+        "value": 124.13,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 5,
+        "value": 3,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 4.2,
+        "value": 2.6,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 4.28,
+        "value": 2.52,
         "status": "ok",
         "reason": null
       },
@@ -1451,7 +1451,7 @@
       "manager_office": "入善土木事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": 100,
         "status": "ok",
@@ -1459,27 +1459,27 @@
       },
       "rate_irrigation_calculated": null,
       "rate_effective": {
-        "value": 37,
+        "value": 36.4,
         "status": "ok",
         "reason": null
       },
       "storage_level_m": {
-        "value": 295.69,
+        "value": 295.61,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 127,
+        "value": 125,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 0.88,
+        "value": 0.66,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 0.88,
+        "value": 0.66,
         "status": "ok",
         "reason": null
       },
@@ -1528,35 +1528,35 @@
         "end_md": "11-30"
       },
       "in_flood_season": false,
-      "obs_time": "2026/12/10 23:00",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
-        "value": 47.4,
+        "value": 100,
         "status": "ok",
         "reason": null
       },
       "rate_irrigation_calculated": null,
       "rate_effective": {
-        "value": 31.8,
+        "value": 70.8,
         "status": "ok",
         "reason": null
       },
       "storage_level_m": {
-        "value": 276.86,
+        "value": 283.11,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 338,
+        "value": 753,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 5.61,
+        "value": 3.2,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 5.61,
+        "value": 3.26,
         "status": "ok",
         "reason": null
       },
@@ -1605,7 +1605,7 @@
         "end_md": "11-30"
       },
       "in_flood_season": false,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": 100,
         "status": "ok",
@@ -1613,27 +1613,27 @@
       },
       "rate_irrigation_calculated": null,
       "rate_effective": {
-        "value": 84,
+        "value": 83.6,
         "status": "ok",
         "reason": null
       },
       "storage_level_m": {
-        "value": 149.62,
+        "value": 149.59,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 179,
+        "value": 178,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 0.3,
+        "value": 0.25,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 0.33,
+        "value": 0.25,
         "status": "ok",
         "reason": null
       },
@@ -1867,35 +1867,35 @@
       "manager_office": "金沢河川国道事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 23:00",
+      "obs_time": "2026/12/18 10:20",
       "rate_irrigation": {
-        "value": 86.9,
+        "value": 82.9,
         "status": "ok",
         "reason": null
       },
       "rate_irrigation_calculated": null,
       "rate_effective": {
-        "value": 86.9,
+        "value": 82.9,
         "status": "ok",
         "reason": null
       },
       "storage_level_m": {
-        "value": 460.06,
+        "value": 458.5,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 164570,
+        "value": 157081,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 67.24,
+        "value": 59.31,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 28.68,
+        "value": 0.43,
         "status": "ok",
         "reason": null
       },
@@ -1944,14 +1944,14 @@
         "end_md": "10-15"
       },
       "in_flood_season": false,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "rate_irrigation_calculated": {
-        "value": 71.35983263598327,
+        "value": 70.98326359832636,
         "status": "ok",
         "reason": null,
         "denominator_1000m3": 23900.0,
@@ -1967,22 +1967,22 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 325.36,
+        "value": 325.28,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 17055,
+        "value": 16965,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 10.44,
+        "value": 10.23,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 10.44,
+        "value": 0.82,
         "status": "ok",
         "reason": null
       },
@@ -2027,14 +2027,14 @@
       "manager_office": "内川ダム管理事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "rate_irrigation_calculated": {
-        "value": 62.33870967741936,
+        "value": 61.2741935483871,
         "status": "ok",
         "reason": null,
         "denominator_1000m3": 6200.0,
@@ -2050,17 +2050,17 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 222.24,
+        "value": 222.01,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 3865,
+        "value": 3799,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 5.82,
+        "value": 3.91,
         "status": "ok",
         "reason": null
       },
@@ -2110,7 +2110,7 @@
       "manager_office": "内川ダム管理事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -2123,7 +2123,7 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 106.37,
+        "value": 106.88,
         "status": "ok",
         "reason": null
       },
@@ -2138,7 +2138,7 @@
         "reason": "欠測（観測所からデータが届いていない）"
       },
       "outflow_m3s": {
-        "value": 1.86,
+        "value": 1.84,
         "status": "ok",
         "reason": null
       },
@@ -2183,7 +2183,7 @@
       "manager_office": "犀川ダム管理事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -2196,22 +2196,22 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 340.06,
+        "value": 338.07,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 6193,
+        "value": 5266,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 17.3,
+        "value": 12.05,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 17.3,
+        "value": 12.09,
         "status": "ok",
         "reason": null
       },
@@ -2256,7 +2256,7 @@
       "manager_office": "犀川ダム管理事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -2269,22 +2269,22 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 98.48,
+        "value": 98.02,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 15,
+        "value": 9,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 7.51,
+        "value": 4.43,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 7.83,
+        "value": 4.48,
         "status": "ok",
         "reason": null
       },
@@ -2329,14 +2329,14 @@
       "manager_office": "奥能登土木総合事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "rate_irrigation_calculated": {
-        "value": 98.47222222222223,
+        "value": 99.51388888888889,
         "status": "ok",
         "reason": null,
         "denominator_1000m3": 1440.0,
@@ -2352,22 +2352,22 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 129.43,
+        "value": 129.51,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 1418,
+        "value": 1433,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 1.65,
+        "value": 2.15,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 1.65,
+        "value": 2.15,
         "status": "ok",
         "reason": null
       },
@@ -2412,7 +2412,7 @@
       "manager_office": "赤瀬ダム管理事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -2425,22 +2425,22 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 103.53,
+        "value": 105.76,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 0,
+        "value": 84,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 6.44,
+        "value": 3.04,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 1.32,
+        "value": 1.5,
         "status": "ok",
         "reason": null
       },
@@ -2485,7 +2485,7 @@
       "manager_office": "大聖寺川ダム統合管理事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -2498,22 +2498,22 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 184.07,
+        "value": 183.54,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 3301,
+        "value": 3019,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 11.35,
+        "value": 11.22,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 11.3,
+        "value": 9.52,
         "status": "ok",
         "reason": null
       },
@@ -2558,7 +2558,7 @@
       "manager_office": "大聖寺川ダム統合管理事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -2571,22 +2571,22 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 131.79,
+        "value": 131.61,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 1185,
+        "value": 1156,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 13.75,
+        "value": 10.77,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 11.68,
+        "value": 10.77,
         "status": "ok",
         "reason": null
       },
@@ -2631,14 +2631,14 @@
       "manager_office": "奥能登土木総合事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "rate_irrigation_calculated": {
-        "value": 100.58823529411765,
+        "value": 103.0392156862745,
         "status": "ok",
         "reason": null,
         "denominator_1000m3": 1020.0,
@@ -2654,22 +2654,22 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 131.15,
+        "value": 131.34,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 1026,
+        "value": 1051,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 0.99,
+        "value": 1.48,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 1.01,
+        "value": 1.48,
         "status": "ok",
         "reason": null
       },
@@ -2714,14 +2714,14 @@
       "manager_office": "珠洲土木事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "rate_irrigation_calculated": {
-        "value": 92.75,
+        "value": 92.33333333333333,
         "status": "ok",
         "reason": null,
         "denominator_1000m3": 1200.0,
@@ -2737,22 +2737,22 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 87.65,
+        "value": 87.61,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 1113,
+        "value": 1108,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 1.7,
+        "value": 1.5,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 1.7,
+        "value": 1.52,
         "status": "ok",
         "reason": null
       },
@@ -2801,35 +2801,35 @@
         "end_md": "10-15"
       },
       "in_flood_season": false,
-      "obs_time": "2026/12/10 23:00",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
-        "value": 63,
+        "value": 65.6,
         "status": "ok",
         "reason": null
       },
       "rate_irrigation_calculated": null,
       "rate_effective": {
-        "value": 60.7,
+        "value": 63.2,
         "status": "ok",
         "reason": null
       },
       "storage_level_m": {
-        "value": 388.66,
+        "value": 389.51,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 230845,
+        "value": 240395,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 43.89,
+        "value": 38.31,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 16.59,
+        "value": 16.66,
         "status": "ok",
         "reason": null
       },
@@ -2878,7 +2878,7 @@
         "end_md": "10-15"
       },
       "in_flood_season": false,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "closed",
@@ -2886,22 +2886,22 @@
       },
       "rate_irrigation_calculated": null,
       "rate_effective": {
-        "value": 81.4,
+        "value": 85.4,
         "status": "ok",
         "reason": null
       },
       "storage_level_m": {
-        "value": 406.42,
+        "value": 407.67,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 35811,
+        "value": 37569,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 7.41,
+        "value": 3.52,
         "status": "ok",
         "reason": null
       },
@@ -2951,30 +2951,30 @@
       "manager_office": "水資源機構　木曽川上流ダム総合管理所（岩屋ダム管理所）",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
-        "value": 85,
+        "value": 86.8,
         "status": "ok",
         "reason": null
       },
       "rate_irrigation_calculated": null,
       "rate_effective": {
-        "value": 56.7,
+        "value": 57.9,
         "status": "ok",
         "reason": null
       },
       "storage_level_m": {
-        "value": 406.49,
+        "value": 407.04,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 85029,
+        "value": 86794,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 47.25,
+        "value": 32.09,
         "status": "ok",
         "reason": null
       },
@@ -3024,35 +3024,35 @@
       "manager_office": "木曽川水系ダム統合管理事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 23:00",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
-        "value": 71.9,
+        "value": 78.9,
         "status": "ok",
         "reason": null
       },
       "rate_irrigation_calculated": null,
       "rate_effective": {
-        "value": 31.1,
+        "value": 34.2,
         "status": "ok",
         "reason": null
       },
       "storage_level_m": {
-        "value": 177.69,
+        "value": 178.23,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 11518,
+        "value": 12645,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 243.95,
+        "value": 278.74,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 277.2,
+        "value": 258.1,
         "status": "ok",
         "reason": null
       },
@@ -3101,35 +3101,35 @@
         "end_md": "10-15"
       },
       "in_flood_season": false,
-      "obs_time": "2026/12/10 23:00",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
-        "value": 72.4,
+        "value": 65.2,
         "status": "ok",
         "reason": null
       },
       "rate_irrigation_calculated": null,
       "rate_effective": {
-        "value": 72.4,
+        "value": 65.2,
         "status": "ok",
         "reason": null
       },
       "storage_level_m": {
-        "value": 202.55,
+        "value": 201.12,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 21908,
+        "value": 19706,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 1.69,
+        "value": 25.39,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 53.87,
+        "value": 0,
         "status": "ok",
         "reason": null
       },
@@ -3178,7 +3178,7 @@
         "end_md": "10-15"
       },
       "in_flood_season": false,
-      "obs_time": "2026/12/10 23:00",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": 100,
         "status": "ok",
@@ -3186,27 +3186,27 @@
       },
       "rate_irrigation_calculated": null,
       "rate_effective": {
-        "value": 22.7,
+        "value": 22.9,
         "status": "ok",
         "reason": null
       },
       "storage_level_m": {
-        "value": 371.08,
+        "value": 371.2,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 3148,
+        "value": 3176,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 4.54,
+        "value": 2.59,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 2.76,
+        "value": 2.58,
         "status": "ok",
         "reason": null
       },
@@ -3251,7 +3251,7 @@
       "manager_office": "郡上土木事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 23:00",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -3264,22 +3264,22 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 571.74,
+        "value": 571.7,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 519,
+        "value": 516,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 1.54,
+        "value": 1.34,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 1.62,
+        "value": 1.41,
         "status": "ok",
         "reason": null
       },
@@ -3324,7 +3324,7 @@
       "manager_office": "恵那土木事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 23:00",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -3337,22 +3337,22 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 733.43,
+        "value": 733.4,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 84,
+        "value": 83,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 0.18,
+        "value": 0.13,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 0.2,
+        "value": 0.13,
         "status": "ok",
         "reason": null
       },
@@ -3397,7 +3397,7 @@
       "manager_office": "下呂土木事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 23:00",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -3410,7 +3410,7 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 687.34,
+        "value": 687.37,
         "status": "ok",
         "reason": null
       },
@@ -3420,12 +3420,12 @@
         "reason": null
       },
       "inflow_m3s": {
-        "value": 0.52,
+        "value": 0.62,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 0.52,
+        "value": 0.61,
         "status": "ok",
         "reason": null
       },
@@ -3470,7 +3470,7 @@
       "manager_office": "恵那土木事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 23:00",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -3483,22 +3483,22 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 567.71,
+        "value": 567.73,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 208,
+        "value": 209,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 0.16,
+        "value": 0.22,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 0.16,
+        "value": 0.19,
         "status": "ok",
         "reason": null
       },
@@ -3543,7 +3543,7 @@
       "manager_office": "高山土木事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 23:00",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -3556,22 +3556,22 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 857.43,
+        "value": 857.34,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 2599,
+        "value": 2580,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 3.96,
+        "value": 3.15,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 3.41,
+        "value": 2.91,
         "status": "ok",
         "reason": null
       },
@@ -3616,7 +3616,7 @@
       "manager_office": "龍ヶ鼻・永平寺ダム統合管理事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -3629,22 +3629,22 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 171.63,
+        "value": 173.07,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 3651,
+        "value": 4037,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 4.57,
+        "value": 5.37,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 2.02,
+        "value": 2.96,
         "status": "ok",
         "reason": null
       },
@@ -3689,7 +3689,7 @@
       "manager_office": "龍ヶ鼻・永平寺ダム統合管理事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -3702,22 +3702,22 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 319.89,
+        "value": 319.96,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 443,
+        "value": 446,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 0.38,
+        "value": 0.58,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 0.38,
+        "value": 0.58,
         "status": "ok",
         "reason": null
       },
@@ -3766,7 +3766,7 @@
         "end_md": "09-30"
       },
       "in_flood_season": false,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -3779,22 +3779,22 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 524.92,
+        "value": 524.64,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 41866,
+        "value": 41265,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 12.54,
+        "value": 14.89,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 8.89,
+        "value": 8.92,
         "status": "ok",
         "reason": null
       },
@@ -3839,7 +3839,7 @@
       "manager_office": "笹生川・浄土寺川ダム統合管理事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -3852,22 +3852,22 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 355.6,
+        "value": 355.59,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 1578,
+        "value": 1577,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 1.34,
+        "value": 1.1,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 1.37,
+        "value": 0.81,
         "status": "ok",
         "reason": null
       },
@@ -3916,7 +3916,7 @@
         "end_md": "09-30"
       },
       "in_flood_season": false,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -3929,22 +3929,22 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 308.01,
+        "value": 307.84,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 5784,
+        "value": 5711,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 4.38,
+        "value": 3.75,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 3.82,
+        "value": 3.8,
         "status": "ok",
         "reason": null
       },
@@ -3989,7 +3989,7 @@
       "manager_office": "広野・桝谷ダム統合管理事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -4002,17 +4002,17 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 319.6,
+        "value": 321.93,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 10825,
+        "value": 12035,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 2.8,
+        "value": 1.53,
         "status": "ok",
         "reason": null
       },
@@ -4062,7 +4062,7 @@
       "manager_office": "河内川・大津呂ダム統合管理事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -4075,7 +4075,7 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 93.61,
+        "value": 93.57,
         "status": "ok",
         "reason": null
       },
@@ -4085,12 +4085,12 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "inflow_m3s": {
-        "value": 0.12,
+        "value": 0.05,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 0.12,
+        "value": 0.09,
         "status": "ok",
         "reason": null
       },
@@ -4139,7 +4139,7 @@
         "end_md": "10-31"
       },
       "in_flood_season": false,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -4152,22 +4152,22 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 190.78,
+        "value": 190.71,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 5433,
+        "value": 5412,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 1.48,
+        "value": 1.12,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 1.45,
+        "value": 1.12,
         "status": "ok",
         "reason": null
       },
@@ -4212,39 +4212,39 @@
       "manager_office": "九頭竜川ダム統合管理事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 23:00",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
-        "value": 83.1,
-        "status": "ok",
-        "reason": null
+        "value": null,
+        "status": "closed",
+        "reason": "閉局"
       },
       "rate_irrigation_calculated": null,
       "rate_effective": {
-        "value": 70.8,
-        "status": "ok",
-        "reason": null
+        "value": null,
+        "status": "closed",
+        "reason": "閉局"
       },
       "storage_level_m": {
-        "value": 555.9,
-        "status": "ok",
-        "reason": null
+        "value": null,
+        "status": "closed",
+        "reason": "閉局"
       },
       "storage_capacity_1000m3": {
-        "value": 157847,
-        "status": "ok",
-        "reason": null
+        "value": null,
+        "status": "closed",
+        "reason": "閉局"
       },
       "inflow_m3s": {
-        "value": 38,
-        "status": "ok",
-        "reason": null
+        "value": null,
+        "status": "closed",
+        "reason": "閉局"
       },
       "outflow_m3s": {
-        "value": 0.01,
-        "status": "ok",
-        "reason": null
+        "value": null,
+        "status": "closed",
+        "reason": "閉局"
       },
-      "data_status": "ok",
+      "data_status": "closed",
       "illustration": null,
       "inclusion": "core",
       "inclusion_reason": null
@@ -4289,39 +4289,39 @@
         "end_md": "07-01"
       },
       "in_flood_season": false,
-      "obs_time": "2026/12/10 23:00",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
-        "value": 92.7,
-        "status": "ok",
-        "reason": null
+        "value": null,
+        "status": "closed",
+        "reason": "閉局"
       },
       "rate_irrigation_calculated": null,
       "rate_effective": {
-        "value": 45.9,
-        "status": "ok",
-        "reason": null
+        "value": null,
+        "status": "closed",
+        "reason": "閉局"
       },
       "storage_level_m": {
-        "value": 363.23,
-        "status": "ok",
-        "reason": null
+        "value": null,
+        "status": "closed",
+        "reason": "閉局"
       },
       "storage_capacity_1000m3": {
-        "value": 45696,
-        "status": "ok",
-        "reason": null
+        "value": null,
+        "status": "closed",
+        "reason": "閉局"
       },
       "inflow_m3s": {
-        "value": 22.2,
-        "status": "ok",
-        "reason": null
+        "value": null,
+        "status": "closed",
+        "reason": "閉局"
       },
       "outflow_m3s": {
-        "value": 22.2,
-        "status": "ok",
-        "reason": null
+        "value": null,
+        "status": "closed",
+        "reason": "閉局"
       },
-      "data_status": "ok",
+      "data_status": "closed",
       "illustration": null,
       "inclusion": "core",
       "inclusion_reason": null
@@ -4555,35 +4555,35 @@
         "end_md": "09-30"
       },
       "in_flood_season": false,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
-        "value": 87.1,
+        "value": 83.7,
         "status": "ok",
         "reason": null
       },
       "rate_irrigation_calculated": null,
       "rate_effective": {
-        "value": 74.5,
+        "value": 71.7,
         "status": "ok",
         "reason": null
       },
       "storage_level_m": {
-        "value": 896.66,
+        "value": 895.78,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 20988,
+        "value": 20191,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 59.01,
+        "value": 27.34,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 61.32,
+        "value": 25.61,
         "status": "ok",
         "reason": null
       },
@@ -4632,39 +4632,39 @@
         "end_md": "09-30"
       },
       "in_flood_season": false,
-      "obs_time": "2026/12/10 23:00",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
-        "value": 25.2,
-        "status": "ok",
-        "reason": null
+        "value": null,
+        "status": "closed",
+        "reason": "閉局"
       },
       "rate_irrigation_calculated": null,
       "rate_effective": {
-        "value": 25.2,
-        "status": "ok",
-        "reason": null
+        "value": null,
+        "status": "closed",
+        "reason": "閉局"
       },
       "storage_level_m": {
-        "value": 805.69,
-        "status": "ok",
-        "reason": null
+        "value": null,
+        "status": "closed",
+        "reason": "閉局"
       },
       "storage_capacity_1000m3": {
-        "value": 4542,
-        "status": "ok",
-        "reason": null
+        "value": null,
+        "status": "closed",
+        "reason": "閉局"
       },
       "inflow_m3s": {
-        "value": 40.38,
-        "status": "ok",
-        "reason": null
+        "value": null,
+        "status": "closed",
+        "reason": "閉局"
       },
       "outflow_m3s": {
-        "value": 55.73,
-        "status": "ok",
-        "reason": null
+        "value": null,
+        "status": "closed",
+        "reason": "閉局"
       },
-      "data_status": "ok",
+      "data_status": "closed",
       "illustration": null,
       "inclusion": "core",
       "inclusion_reason": null
@@ -4709,35 +4709,35 @@
         "end_md": "07-20"
       },
       "in_flood_season": false,
-      "obs_time": "2026/12/10 23:00",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
-        "value": 64.9,
+        "value": 65,
         "status": "ok",
         "reason": null
       },
       "rate_irrigation_calculated": null,
       "rate_effective": {
-        "value": 48.7,
+        "value": 48.9,
         "status": "ok",
         "reason": null
       },
       "storage_level_m": {
-        "value": 606.96,
+        "value": 606.99,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 15455,
+        "value": 15493,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 36.24,
+        "value": 26.96,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 39.57,
+        "value": 19.7,
         "status": "ok",
         "reason": null
       },
@@ -4786,39 +4786,39 @@
         "end_md": "10-15"
       },
       "in_flood_season": false,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
-        "value": 96.4,
-        "status": "ok",
-        "reason": null
+        "value": null,
+        "status": "closed",
+        "reason": "閉局"
       },
       "rate_irrigation_calculated": null,
       "rate_effective": {
-        "value": 96.4,
-        "status": "ok",
-        "reason": null
+        "value": null,
+        "status": "closed",
+        "reason": "閉局"
       },
       "storage_level_m": {
-        "value": 1121.02,
-        "status": "ok",
-        "reason": null
+        "value": null,
+        "status": "closed",
+        "reason": "閉局"
       },
       "storage_capacity_1000m3": {
-        "value": 53020,
-        "status": "ok",
-        "reason": null
+        "value": null,
+        "status": "closed",
+        "reason": "閉局"
       },
       "inflow_m3s": {
-        "value": 9.73,
-        "status": "ok",
-        "reason": null
+        "value": null,
+        "status": "closed",
+        "reason": "閉局"
       },
       "outflow_m3s": {
-        "value": 0.84,
-        "status": "ok",
-        "reason": null
+        "value": null,
+        "status": "closed",
+        "reason": "閉局"
       },
-      "data_status": "ok",
+      "data_status": "closed",
       "illustration": null,
       "inclusion": "core",
       "inclusion_reason": null
@@ -4859,7 +4859,7 @@
       "manager_office": "長野建設事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -4872,7 +4872,7 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 552.94,
+        "value": 551.39,
         "status": "ok",
         "reason": null
       },
@@ -4882,12 +4882,12 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "inflow_m3s": {
-        "value": 29.12,
+        "value": 14,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 21.83,
+        "value": 14.98,
         "status": "ok",
         "reason": null
       },
@@ -4932,7 +4932,7 @@
       "manager_office": "飯田建設事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:00",
+      "obs_time": "2026/12/18 10:00",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -4945,7 +4945,7 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 666.43,
+        "value": 666.86,
         "status": "ok",
         "reason": null
       },
@@ -4955,12 +4955,12 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "inflow_m3s": {
-        "value": 8.71,
+        "value": 3.77,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 8.71,
+        "value": 3.77,
         "status": "ok",
         "reason": null
       },
@@ -5005,9 +5005,9 @@
       "manager_office": "佐久建設事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
-        "value": 82.4,
+        "value": 79.6,
         "status": "ok",
         "reason": null
       },
@@ -5018,22 +5018,22 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 798.06,
+        "value": 798.01,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 194,
+        "value": 187,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 1.94,
+        "value": 0.21,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 1.81,
+        "value": 0.2,
         "status": "ok",
         "reason": null
       },
@@ -5078,7 +5078,7 @@
       "manager_office": "長野建設事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -5091,7 +5091,7 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 861.77,
+        "value": 861.92,
         "status": "ok",
         "reason": null
       },
@@ -5101,12 +5101,12 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "inflow_m3s": {
-        "value": 12.15,
+        "value": 5.11,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 11.58,
+        "value": 6.37,
         "status": "ok",
         "reason": null
       },
@@ -5151,7 +5151,7 @@
       "manager_office": "松本建設事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -5164,22 +5164,22 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 1053.95,
+        "value": 1053.81,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 3043,
+        "value": 3003,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 6.18,
+        "value": 4.7,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 6.18,
+        "value": 4.87,
         "status": "ok",
         "reason": null
       },
@@ -5224,9 +5224,9 @@
       "manager_office": "佐久建設事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
-        "value": 12.7,
+        "value": 12.3,
         "status": "ok",
         "reason": null
       },
@@ -5237,22 +5237,22 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 981.31,
+        "value": 981.19,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 456,
+        "value": 448,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 1.1,
+        "value": 0.65,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 1.1,
+        "value": 0.65,
         "status": "ok",
         "reason": null
       },
@@ -5297,7 +5297,7 @@
       "manager_office": "上田建設事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -5310,22 +5310,22 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 827.36,
+        "value": 827.42,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 684,
+        "value": 692,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 1.15,
+        "value": 0.71,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 0.83,
+        "value": 0.98,
         "status": "ok",
         "reason": null
       },
@@ -5370,7 +5370,7 @@
       "manager_office": "伊那建設事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:00",
+      "obs_time": "2026/12/18 10:00",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -5383,22 +5383,22 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 903.74,
+        "value": 903.44,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 491,
+        "value": 470,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 6.02,
+        "value": 3.47,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 5.88,
+        "value": 3.47,
         "status": "ok",
         "reason": null
       },
@@ -5443,7 +5443,7 @@
       "manager_office": "飯田建設事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:00",
+      "obs_time": "2026/12/18 10:00",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -5456,22 +5456,22 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 891.9,
+        "value": 891.98,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 171,
+        "value": 174,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 6.3,
+        "value": 2.54,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 5.98,
+        "value": 2.41,
         "status": "ok",
         "reason": null
       },
@@ -5516,7 +5516,7 @@
       "manager_office": "伊那建設事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -5529,22 +5529,22 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 847.03,
+        "value": 846.81,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 3950,
+        "value": 3888,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 2.35,
+        "value": 1.54,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 2.35,
+        "value": 1.58,
         "status": "ok",
         "reason": null
       },
@@ -5589,7 +5589,7 @@
       "manager_office": "須坂建設事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:00",
+      "obs_time": "2026/12/18 10:00",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -5602,17 +5602,17 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 837.3,
+        "value": 839.8,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 449,
+        "value": 579,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 0.66,
+        "value": 0.4,
         "status": "ok",
         "reason": null
       },
@@ -5662,7 +5662,7 @@
       "manager_office": "上田建設事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -5675,22 +5675,22 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 1122.73,
+        "value": 1122.72,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 110,
+        "value": 109,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 0.06,
+        "value": 0.05,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 0.06,
+        "value": 0.05,
         "status": "ok",
         "reason": null
       },
@@ -5735,9 +5735,9 @@
       "manager_office": "松本建設事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
-        "value": 50,
+        "value": 49.7,
         "status": "ok",
         "reason": null
       },
@@ -5748,7 +5748,7 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 998.21,
+        "value": 998.14,
         "status": "ok",
         "reason": null
       },
@@ -5758,12 +5758,12 @@
         "reason": null
       },
       "inflow_m3s": {
-        "value": 0.24,
+        "value": 0.2,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 0.22,
+        "value": 0.18,
         "status": "ok",
         "reason": null
       },
@@ -5808,7 +5808,7 @@
       "manager_office": "松本建設事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": 27.1,
         "status": "ok",
@@ -5821,7 +5821,7 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 873.1,
+        "value": 873.11,
         "status": "ok",
         "reason": null
       },
@@ -5831,12 +5831,12 @@
         "reason": null
       },
       "inflow_m3s": {
-        "value": 0.57,
+        "value": 0.58,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 0.57,
+        "value": 0.58,
         "status": "ok",
         "reason": null
       },
@@ -5881,7 +5881,7 @@
       "manager_office": "松本建設事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": 34.6,
         "status": "ok",
@@ -5904,7 +5904,7 @@
         "reason": null
       },
       "inflow_m3s": {
-        "value": 0.63,
+        "value": 0.33,
         "status": "ok",
         "reason": null
       },
@@ -5954,7 +5954,7 @@
       "manager_office": "佐久建設事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
@@ -5967,22 +5967,22 @@
         "reason": "未提供（この観測所では公表されていない項目）"
       },
       "storage_level_m": {
-        "value": 1055.1,
+        "value": 1055.02,
         "status": "ok",
         "reason": null
       },
       "storage_capacity_1000m3": {
-        "value": 251,
+        "value": 249,
         "status": "ok",
         "reason": null
       },
       "inflow_m3s": {
-        "value": 0.2,
+        "value": 0.1,
         "status": "ok",
         "reason": null
       },
       "outflow_m3s": {
-        "value": 0.2,
+        "value": 0.1,
         "status": "ok",
         "reason": null
       },
@@ -6027,7 +6027,7 @@
       "manager_office": "長野建設事務所",
       "flood_season": null,
       "in_flood_season": null,
-      "obs_time": "2026/12/10 22:50",
+      "obs_time": "2026/12/18 10:10",
       "rate_irrigation": {
         "value": null,
         "status": "not_provided",
